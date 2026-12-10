@@ -1,2 +1,2 @@
-# python-_Basicd
+# Python-_Basics
 My python learning projects 
